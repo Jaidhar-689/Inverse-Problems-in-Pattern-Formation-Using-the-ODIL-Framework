@@ -1,0 +1,372 @@
+c:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\wave.py
+multigrid levels: [(64, 64), (32, 32), (16, 16), (8, 8), (4, 4), (2, 2)]
+Running AdamNative optimizer
+
+epoch=00000
+residual: fu:345.03
+error: u:0.58093
+memory: 432 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 4.325 s, walltime+callback: 4.326 s, walltime/epoch: 0.000 ms
+throughput: 0.000 Mcells/s
+u_00000.jpeg ut_00000.jpeg
+error_t.jpeg
+
+epoch=00100
+residual: fu:37.572
+error: u:0.51945
+memory: 499 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 6.037 s, walltime+callback: 7.740 s, walltime/epoch: 17.125 ms
+throughput: 0.239 Mcells/s
+
+epoch=00200
+residual: fu:16.62
+error: u:0.54407
+memory: 499 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 6.587 s, walltime+callback: 8.657 s, walltime/epoch: 5.500 ms
+throughput: 0.745 Mcells/s
+
+epoch=00300
+residual: fu:13.822
+error: u:0.59416
+memory: 500 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 7.148 s, walltime+callback: 9.388 s, walltime/epoch: 5.605 ms
+throughput: 0.731 Mcells/s
+
+epoch=00400
+residual: fu:11.961
+error: u:0.64989
+memory: 500 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 7.584 s, walltime+callback: 9.954 s, walltime/epoch: 4.369 ms
+throughput: 0.937 Mcells/s
+
+epoch=00500
+residual: fu:10.61
+error: u:0.70292
+memory: 501 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 8.059 s, walltime+callback: 10.615 s, walltime/epoch: 4.745 ms
+throughput: 0.863 Mcells/s
+
+epoch=00600
+residual: fu:9.6065
+error: u:0.74978
+memory: 501 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 8.636 s, walltime+callback: 11.408 s, walltime/epoch: 5.775 ms
+throughput: 0.709 Mcells/s
+
+epoch=00700
+residual: fu:8.8383
+error: u:0.78875
+memory: 502 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 9.109 s, walltime+callback: 12.058 s, walltime/epoch: 4.729 ms
+throughput: 0.866 Mcells/s
+
+epoch=00800
+residual: fu:8.2562
+error: u:0.81936
+memory: 502 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 9.591 s, walltime+callback: 12.701 s, walltime/epoch: 4.819 ms
+throughput: 0.850 Mcells/s
+
+epoch=00900
+residual: fu:7.7896
+error: u:0.84199
+memory: 502 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 9.993 s, walltime+callback: 13.260 s, walltime/epoch: 4.021 ms
+throughput: 1.019 Mcells/s
+
+epoch=01000
+residual: fu:7.3921
+error: u:0.85755
+memory: 503 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 10.371 s, walltime+callback: 13.765 s, walltime/epoch: 3.781 ms
+throughput: 1.083 Mcells/s
+u_00001.jpeg ut_00001.jpeg
+error_t.jpeg
+
+epoch=01100
+residual: fu:7.0742
+error: u:0.86724
+memory: 512 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 10.822 s, walltime+callback: 15.503 s, walltime/epoch: 4.509 ms
+throughput: 0.908 Mcells/s
+
+epoch=01200
+residual: fu:6.7899
+error: u:0.87227
+memory: 507 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 11.367 s, walltime+callback: 16.241 s, walltime/epoch: 5.445 ms
+throughput: 0.752 Mcells/s
+
+epoch=01300
+residual: fu:6.5451
+error: u:0.87381
+memory: 507 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 11.845 s, walltime+callback: 16.880 s, walltime/epoch: 4.783 ms
+throughput: 0.856 Mcells/s
+
+epoch=01400
+residual: fu:6.2969
+error: u:0.87292
+memory: 508 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 12.354 s, walltime+callback: 17.569 s, walltime/epoch: 5.090 ms
+throughput: 0.805 Mcells/s
+
+epoch=01500
+residual: fu:6.0752
+error: u:0.87046
+memory: 508 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 12.981 s, walltime+callback: 18.364 s, walltime/epoch: 6.265 ms
+throughput: 0.654 Mcells/s
+
+epoch=01600
+residual: fu:5.8473
+error: u:0.86716
+memory: 506 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 13.469 s, walltime+callback: 18.996 s, walltime/epoch: 4.887 ms
+throughput: 0.838 Mcells/s
+
+epoch=01700
+residual: fu:5.6397
+error: u:0.86349
+memory: 509 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 14.148 s, walltime+callback: 19.864 s, walltime/epoch: 6.785 ms
+throughput: 0.604 Mcells/s
+
+epoch=01800
+residual: fu:5.4323
+error: u:0.85988
+memory: 509 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 14.661 s, walltime+callback: 20.537 s, walltime/epoch: 5.128 ms
+throughput: 0.799 Mcells/s
+
+epoch=01900
+residual: fu:5.2039
+error: u:0.85648
+memory: 508 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 15.050 s, walltime+callback: 21.066 s, walltime/epoch: 3.897 ms
+throughput: 1.051 Mcells/s
+
+epoch=02000
+residual: fu:5.0151
+error: u:0.85347
+memory: 509 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 15.486 s, walltime+callback: 21.690 s, walltime/epoch: 4.354 ms
+throughput: 0.941 Mcells/s
+u_00002.jpeg ut_00002.jpeg
+error_t.jpeg
+
+epoch=02100
+residual: fu:4.7928
+error: u:0.85101
+memory: 522 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 16.032 s, walltime+callback: 23.544 s, walltime/epoch: 5.462 ms
+throughput: 0.750 Mcells/s
+
+epoch=02200
+residual: fu:4.6155
+error: u:0.84911
+memory: 523 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 16.776 s, walltime+callback: 24.443 s, walltime/epoch: 7.443 ms
+throughput: 0.550 Mcells/s
+
+epoch=02300
+residual: fu:4.3995
+error: u:0.8478
+memory: 522 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 17.289 s, walltime+callback: 25.130 s, walltime/epoch: 5.129 ms
+throughput: 0.799 Mcells/s
+
+epoch=02400
+residual: fu:4.2267
+error: u:0.84712
+memory: 523 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 17.831 s, walltime+callback: 25.833 s, walltime/epoch: 5.423 ms
+throughput: 0.755 Mcells/s
+
+epoch=02500
+residual: fu:4.0204
+error: u:0.847
+memory: 524 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 18.317 s, walltime+callback: 26.460 s, walltime/epoch: 4.854 ms
+throughput: 0.844 Mcells/s
+
+epoch=02600
+residual: fu:3.8521
+error: u:0.84741
+memory: 524 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 18.737 s, walltime+callback: 27.012 s, walltime/epoch: 4.200 ms
+throughput: 0.975 Mcells/s
+
+epoch=02700
+residual: fu:3.6327
+error: u:0.84829
+memory: 524 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 19.121 s, walltime+callback: 27.536 s, walltime/epoch: 3.846 ms
+throughput: 1.065 Mcells/s
+
+epoch=02800
+residual: fu:3.4575
+error: u:0.84966
+memory: 524 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 19.805 s, walltime+callback: 28.385 s, walltime/epoch: 6.842 ms
+throughput: 0.599 Mcells/s
+
+epoch=02900
+residual: fu:3.2864
+error: u:0.85147
+memory: 525 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 20.286 s, walltime+callback: 29.057 s, walltime/epoch: 4.806 ms
+throughput: 0.852 Mcells/s
+
+epoch=03000
+residual: fu:3.1323
+error: u:0.85363
+memory: 525 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 20.678 s, walltime+callback: 29.579 s, walltime/epoch: 3.924 ms
+throughput: 1.044 Mcells/s
+u_00003.jpeg ut_00003.jpeg
+error_t.jpeg
+
+epoch=03100
+residual: fu:2.9299
+error: u:0.85607
+memory: 540 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 21.281 s, walltime+callback: 31.419 s, walltime/epoch: 6.023 ms
+throughput: 0.680 Mcells/s
+
+epoch=03200
+residual: fu:2.7634
+error: u:0.85877
+memory: 534 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 21.884 s, walltime+callback: 32.229 s, walltime/epoch: 6.032 ms
+throughput: 0.679 Mcells/s
+
+epoch=03300
+residual: fu:2.6087
+error: u:0.86168
+memory: 534 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 22.987 s, walltime+callback: 33.668 s, walltime/epoch: 11.029 ms
+throughput: 0.371 Mcells/s
+
+epoch=03400
+residual: fu:2.5051
+error: u:0.86478
+memory: 534 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 23.461 s, walltime+callback: 34.285 s, walltime/epoch: 4.745 ms
+throughput: 0.863 Mcells/s
+
+epoch=03500
+residual: fu:2.2997
+error: u:0.86794
+memory: 534 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 23.970 s, walltime+callback: 34.935 s, walltime/epoch: 5.092 ms
+throughput: 0.804 Mcells/s
+
+epoch=03600
+residual: fu:2.2007
+error: u:0.87123
+memory: 535 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 25.358 s, walltime+callback: 36.579 s, walltime/epoch: 13.878 ms
+throughput: 0.295 Mcells/s
+
+epoch=03700
+residual: fu:2.0305
+error: u:0.8746
+memory: 536 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 25.978 s, walltime+callback: 37.749 s, walltime/epoch: 6.197 ms
+throughput: 0.661 Mcells/s
+
+epoch=03800
+residual: fu:1.8953
+error: u:0.87788
+memory: 536 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 26.524 s, walltime+callback: 38.458 s, walltime/epoch: 5.458 ms
+throughput: 0.750 Mcells/s
+
+epoch=03900
+residual: fu:1.7504
+error: u:0.88118
+memory: 536 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 28.108 s, walltime+callback: 40.587 s, walltime/epoch: 15.844 ms
+throughput: 0.259 Mcells/s
+
+epoch=04000
+residual: fu:1.6655
+error: u:0.88439
+memory: 536 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 29.631 s, walltime+callback: 42.850 s, walltime/epoch: 15.225 ms
+throughput: 0.269 Mcells/s
+u_00004.jpeg ut_00004.jpeg
+error_t.jpeg
+
+epoch=04100
+residual: fu:1.531
+error: u:0.88755
+memory: 546 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 31.255 s, walltime+callback: 49.687 s, walltime/epoch: 16.241 ms
+throughput: 0.252 Mcells/s
+
+epoch=04200
+residual: fu:1.4778
+error: u:0.89068
+memory: 546 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 32.871 s, walltime+callback: 51.968 s, walltime/epoch: 16.159 ms
+throughput: 0.253 Mcells/s
+
+epoch=04300
+residual: fu:1.3422
+error: u:0.89373
+memory: 547 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 34.655 s, walltime+callback: 54.549 s, walltime/epoch: 17.846 ms
+throughput: 0.230 Mcells/s
+
+epoch=04400
+residual: fu:1.2228
+error: u:0.8967
+memory: 547 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 36.268 s, walltime+callback: 56.889 s, walltime/epoch: 16.127 ms
+throughput: 0.254 Mcells/s
+
+epoch=04500
+residual: fu:1.1699
+error: u:0.89951
+memory: 547 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 37.825 s, walltime+callback: 58.984 s, walltime/epoch: 15.573 ms
+throughput: 0.263 Mcells/s
+
+epoch=04600
+residual: fu:1.0353
+error: u:0.90222
+memory: 546 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 39.395 s, walltime+callback: 61.219 s, walltime/epoch: 15.692 ms
+throughput: 0.261 Mcells/s
+
+epoch=04700
+residual: fu:1.0669
+error: u:0.9048
+memory: 548 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 41.059 s, walltime+callback: 63.585 s, walltime/epoch: 16.648 ms
+throughput: 0.246 Mcells/s
+
+epoch=04800
+residual: fu:0.90893
+error: u:0.90717
+memory: 548 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 42.793 s, walltime+callback: 65.954 s, walltime/epoch: 17.339 ms
+throughput: 0.236 Mcells/s
+
+epoch=04900
+residual: fu:0.83798
+error: u:0.90944
+memory: 548 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 44.543 s, walltime+callback: 68.607 s, walltime/epoch: 17.503 ms
+throughput: 0.234 Mcells/s
+
+epoch=05000
+residual: fu:0.81279
+error: u:0.91163
+memory: 549 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 46.216 s, walltime+callback: 70.929 s, walltime/epoch: 16.726 ms
+throughput: 0.245 Mcells/s
+u_00005.jpeg ut_00005.jpeg
+error_t.jpeg

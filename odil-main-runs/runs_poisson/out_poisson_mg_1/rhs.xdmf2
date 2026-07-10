@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<!DOCTYPE Xdmf SYSTEM "Xdmf.dtd" []>
+<Xdmf Version="2.0">
+ <Domain>
+   <Grid Name="mesh" GridType="Uniform">
+     <Topology TopologyType="3DCORECTMesh" Dimensions="2 33 33"/>
+     <Geometry GeometryType="ORIGIN_DXDYDZ">
+       <DataItem Name="Origin" Dimensions="3" NumberType="Float" Precision="8" Format="XML">
+         0 0 0
+       </DataItem>
+       <DataItem Name="Spacing" Dimensions="3" NumberType="Float" Precision="8" Format="XML">
+         0.03125 0.03125 0.03125
+       </DataItem>
+     </Geometry>
+     <Attribute Name="rhs" AttributeType="Scalar" Center="Cell">
+       <DataItem ItemType="HyperSlab" Dimensions="1 32 32" Type="HyperSlab">
+           <DataItem Dimensions="3 3" Format="XML">
+             0 0 0
+             1 1 1
+             1 32 32
+           </DataItem>
+           <DataItem Dimensions="1 32 32" Seek="0" Precision="8" NumberType="Double" Format="Binary">
+             rhs.raw
+           </DataItem>
+       </DataItem>
+     </Attribute>
+   </Grid>
+ </Domain>
+</Xdmf>

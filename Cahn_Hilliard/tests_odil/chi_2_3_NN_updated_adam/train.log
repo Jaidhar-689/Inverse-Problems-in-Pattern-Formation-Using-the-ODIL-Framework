@@ -1,0 +1,51 @@
+c:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Cahn_Hilliard\ODIL\Odil_test_nn_main.py
+--> Attempting to load data from: C:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Cahn_Hilliard\Data\chi_2_3_64\data.pkl
+Mapping FiPy sparse data to ODIL uniform constant dt grid...
+--> Imposing data across 10 random time slices (Total spatial points: 163840).
+odil time: [  0.   2.   4.   6.   8.  10.  12.  14.  16.  18.  20.  22.  24.  26.
+  28.  30.  32.  34.  36.  38.  40.  42.  44.  46.  48.  50.  52.  54.
+  56.  58.  60.  62.  64.  66.  68.  70.  72.  74.  76.  78.  80.  82.
+  84.  86.  88.  90.  92.  94.  96.  98. 100. 102. 104. 106. 108. 110.
+ 112. 114. 116. 118. 120. 122. 124. 126.]
+Fipy time: [  0.   2.   4.   6.   8.  10.  12.  14.  16.  18.  20.  22.  24.  26.
+  28.  30.  32.  34.  36.  38.  40.  42.  44.  46.  48.  50.  52.  54.
+  56.  58.  60.  62.  64.  66.  68.  70.  72.  74.  76.  78.  80.  82.
+  84.  86.  88.  90.  92.  94.  96.  98. 100. 102. 104. 106. 108. 110.
+ 112. 114. 116. 118. 120. 122. 124. 126.]
+difference time: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+Starting optimization to infer constant 'chi'...
+Running AdamNative optimizer
+
+epoch=00000
+residual: eqn:2.9748, imp:0
+epoch=0, phi_rel_err=0.0000e+00, df_dphi_rel_err=8.1181e-01
+memory: 2090 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 7.631 s, walltime+callback: 7.632 s, walltime/epoch: 0.000 ms
+throughput: 0.000 Mcells/s
+non_ideal_term_00000.png
+phi_00000.png
+
+epoch=00050
+residual: eqn:0.42087, imp:0.12477
+epoch=50, phi_rel_err=1.0647e-03, df_dphi_rel_err=7.2301e-01
+memory: 2540 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 125.353 s, walltime+callback: 131.033 s, walltime/epoch: 2354.457 ms
+throughput: 0.445 Mcells/s
+
+epoch=00100
+residual: eqn:0.15741, imp:0.048489
+epoch=100, phi_rel_err=3.2904e-04, df_dphi_rel_err=7.0464e-01
+memory: 2481 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 235.145 s, walltime+callback: 241.670 s, walltime/epoch: 2195.830 ms
+throughput: 0.478 Mcells/s
+non_ideal_term_00001.png
+phi_00001.png
+
+epoch=00150
+residual: eqn:0.17427, imp:0.02665
+epoch=150, phi_rel_err=1.9465e-04, df_dphi_rel_err=6.9093e-01
+memory: 2663 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 342.121 s, walltime+callback: 352.139 s, walltime/epoch: 2139.531 ms
+throughput: 0.490 Mcells/s

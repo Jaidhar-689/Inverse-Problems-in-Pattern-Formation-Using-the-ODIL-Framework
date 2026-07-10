@@ -1,0 +1,398 @@
+c:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Cahn_Hilliard\ODIL\1CH_Main_odil.py
+--> Attempting to load data from: C:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Cahn_Hilliard\Data\chi_2_2_64\data.pkl
+Mapping FiPy sparse data to ODIL uniform constant dt grid...
+--> Imposing data across 64 random time slices (Total spatial points: 1048576).
+odil time: [   0.   33.   66.   99.  132.  165.  198.  231.  264.  297.  330.  363.
+  396.  429.  462.  495.  528.  561.  594.  627.  660.  693.  726.  759.
+  792.  825.  858.  891.  924.  957.  990. 1023. 1056. 1089. 1122. 1155.
+ 1188. 1221. 1254. 1287. 1320. 1353. 1386. 1419. 1452. 1485. 1518. 1551.
+ 1584. 1617. 1650. 1683. 1716. 1749. 1782. 1815. 1848. 1881. 1914. 1947.
+ 1980. 2013. 2046. 2079.]
+Fipy time: [   0.   33.   66.   99.  132.  165.  198.  231.  264.  297.  330.  363.
+  396.  429.  462.  495.  528.  561.  594.  627.  660.  693.  726.  759.
+  792.  825.  858.  891.  924.  957.  990. 1023. 1056. 1089. 1122. 1155.
+ 1188. 1221. 1254. 1287. 1320. 1353. 1386. 1419. 1452. 1485. 1518. 1551.
+ 1584. 1617. 1650. 1683. 1716. 1749. 1782. 1815. 1848. 1881. 1914. 1947.
+ 1980. 2013. 2046. 2079.]
+difference time: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+Starting optimization to infer constant 'chi'...
+Running L-BFGS-B optimizer
+
+epoch=00000
+residual: eqn:0.23589, imp:0
+epoch=0, predicted_chi=2, phi_rel_err(x,y,t)=0.0000e+00
+memory: 1024 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2.577 s, walltime+callback: 2.578 s, walltime/epoch: 0.000 ms
+throughput: 0.000 Mcells/s
+chi_00000.png
+phi_00000.png
+
+epoch=00050
+residual: eqn:0.031822, imp:0.0048249
+epoch=50, predicted_chi=2.0101, phi_rel_err(x,y,t)=3.8742e-05
+memory: 2165 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 27.383 s, walltime+callback: 30.748 s, walltime/epoch: 496.125 ms
+throughput: 2.114 Mcells/s
+
+epoch=00100
+residual: eqn:0.019453, imp:0.0050939
+epoch=100, predicted_chi=2.0127, phi_rel_err(x,y,t)=1.9908e-05
+memory: 2184 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 58.017 s, walltime+callback: 62.332 s, walltime/epoch: 612.677 ms
+throughput: 1.711 Mcells/s
+
+epoch=00150
+residual: eqn:0.015044, imp:0.0055169
+epoch=150, predicted_chi=2.0145, phi_rel_err(x,y,t)=1.7826e-05
+memory: 2184 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 88.250 s, walltime+callback: 93.472 s, walltime/epoch: 604.663 ms
+throughput: 1.734 Mcells/s
+
+epoch=00200
+residual: eqn:0.01294, imp:0.0058779
+epoch=200, predicted_chi=2.0161, phi_rel_err(x,y,t)=1.7985e-05
+memory: 2184 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 118.216 s, walltime+callback: 124.373 s, walltime/epoch: 599.324 ms
+throughput: 1.750 Mcells/s
+
+epoch=00250
+residual: eqn:0.011841, imp:0.0061754
+epoch=250, predicted_chi=2.0176, phi_rel_err(x,y,t)=1.8149e-05
+memory: 2184 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 148.178 s, walltime+callback: 155.258 s, walltime/epoch: 599.241 ms
+throughput: 1.750 Mcells/s
+
+epoch=00300
+residual: eqn:0.011121, imp:0.0063841
+epoch=300, predicted_chi=2.0191, phi_rel_err(x,y,t)=1.8560e-05
+memory: 2184 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 178.825 s, walltime+callback: 186.826 s, walltime/epoch: 612.927 ms
+throughput: 1.711 Mcells/s
+chi_00001.png
+phi_00001.png
+
+epoch=00350
+residual: eqn:0.010661, imp:0.0065253
+epoch=350, predicted_chi=2.0207, phi_rel_err(x,y,t)=1.9236e-05
+memory: 2062 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 209.431 s, walltime+callback: 221.229 s, walltime/epoch: 612.135 ms
+throughput: 1.713 Mcells/s
+
+epoch=00400
+residual: eqn:0.010319, imp:0.0066249
+epoch=400, predicted_chi=2.0226, phi_rel_err(x,y,t)=1.9650e-05
+memory: 2062 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 239.188 s, walltime+callback: 251.870 s, walltime/epoch: 595.126 ms
+throughput: 1.762 Mcells/s
+
+epoch=00450
+residual: eqn:0.010051, imp:0.0066441
+epoch=450, predicted_chi=2.0247, phi_rel_err(x,y,t)=1.9848e-05
+memory: 2062 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 268.451 s, walltime+callback: 282.011 s, walltime/epoch: 585.265 ms
+throughput: 1.792 Mcells/s
+
+epoch=00500
+residual: eqn:0.0098394, imp:0.0065959
+epoch=500, predicted_chi=2.0274, phi_rel_err(x,y,t)=1.9823e-05
+memory: 2062 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 298.346 s, walltime+callback: 312.805 s, walltime/epoch: 597.889 ms
+throughput: 1.754 Mcells/s
+
+epoch=00550
+residual: eqn:0.0096265, imp:0.0065185
+epoch=550, predicted_chi=2.0309, phi_rel_err(x,y,t)=1.9742e-05
+memory: 2063 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 327.782 s, walltime+callback: 343.158 s, walltime/epoch: 588.723 ms
+throughput: 1.781 Mcells/s
+
+epoch=00600
+residual: eqn:0.0093943, imp:0.0064245
+epoch=600, predicted_chi=2.0354, phi_rel_err(x,y,t)=2.0359e-05
+memory: 2062 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 357.464 s, walltime+callback: 373.752 s, walltime/epoch: 593.656 ms
+throughput: 1.766 Mcells/s
+chi_00002.png
+phi_00002.png
+
+epoch=00650
+residual: eqn:0.0091133, imp:0.0063028
+epoch=650, predicted_chi=2.0418, phi_rel_err(x,y,t)=1.9814e-05
+memory: 2152 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 387.435 s, walltime+callback: 407.055 s, walltime/epoch: 599.410 ms
+throughput: 1.749 Mcells/s
+
+epoch=00700
+residual: eqn:0.0088378, imp:0.0061629
+epoch=700, predicted_chi=2.0485, phi_rel_err(x,y,t)=1.9947e-05
+memory: 2153 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 416.786 s, walltime+callback: 437.318 s, walltime/epoch: 587.022 ms
+throughput: 1.786 Mcells/s
+
+epoch=00750
+residual: eqn:0.0085556, imp:0.0060914
+epoch=750, predicted_chi=2.0551, phi_rel_err(x,y,t)=1.9835e-05
+memory: 2035 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 446.349 s, walltime+callback: 467.768 s, walltime/epoch: 591.254 ms
+throughput: 1.773 Mcells/s
+
+epoch=00800
+residual: eqn:0.0082989, imp:0.0059736
+epoch=800, predicted_chi=2.061, phi_rel_err(x,y,t)=1.9782e-05
+memory: 2035 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 475.917 s, walltime+callback: 498.241 s, walltime/epoch: 591.372 ms
+throughput: 1.773 Mcells/s
+
+epoch=00850
+residual: eqn:0.0080646, imp:0.0059375
+epoch=850, predicted_chi=2.0662, phi_rel_err(x,y,t)=2.0093e-05
+memory: 2035 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 506.002 s, walltime+callback: 529.246 s, walltime/epoch: 601.701 ms
+throughput: 1.743 Mcells/s
+
+epoch=00900
+residual: eqn:0.0078903, imp:0.0058872
+epoch=900, predicted_chi=2.0697, phi_rel_err(x,y,t)=1.9816e-05
+memory: 2035 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 535.151 s, walltime+callback: 559.315 s, walltime/epoch: 582.971 ms
+throughput: 1.799 Mcells/s
+chi_00003.png
+phi_00003.png
+
+epoch=00950
+residual: eqn:0.0077552, imp:0.0058461
+epoch=950, predicted_chi=2.0725, phi_rel_err(x,y,t)=1.9332e-05
+memory: 1946 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 564.939 s, walltime+callback: 592.724 s, walltime/epoch: 595.765 ms
+throughput: 1.760 Mcells/s
+
+epoch=01000
+residual: eqn:0.0076166, imp:0.0058404
+epoch=1000, predicted_chi=2.0759, phi_rel_err(x,y,t)=1.9406e-05
+memory: 1946 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 595.000 s, walltime+callback: 623.673 s, walltime/epoch: 601.207 ms
+throughput: 1.744 Mcells/s
+
+epoch=01050
+residual: eqn:0.0075045, imp:0.0058299
+epoch=1050, predicted_chi=2.0784, phi_rel_err(x,y,t)=1.9086e-05
+memory: 1946 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 624.102 s, walltime+callback: 653.666 s, walltime/epoch: 582.041 ms
+throughput: 1.802 Mcells/s
+
+epoch=01100
+residual: eqn:0.0073899, imp:0.0058154
+epoch=1100, predicted_chi=2.0819, phi_rel_err(x,y,t)=1.9101e-05
+memory: 1946 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 653.531 s, walltime+callback: 683.993 s, walltime/epoch: 588.592 ms
+throughput: 1.781 Mcells/s
+
+epoch=01150
+residual: eqn:0.0072993, imp:0.0057618
+epoch=1150, predicted_chi=2.0845, phi_rel_err(x,y,t)=1.8846e-05
+memory: 1946 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 683.073 s, walltime+callback: 714.430 s, walltime/epoch: 590.837 ms
+throughput: 1.775 Mcells/s
+
+epoch=01200
+residual: eqn:0.0071936, imp:0.0057176
+epoch=1200, predicted_chi=2.0887, phi_rel_err(x,y,t)=1.9136e-05
+memory: 1946 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 713.384 s, walltime+callback: 745.640 s, walltime/epoch: 606.221 ms
+throughput: 1.730 Mcells/s
+chi_00004.png
+phi_00004.png
+
+epoch=01250
+residual: eqn:0.0070838, imp:0.005672
+epoch=1250, predicted_chi=2.0929, phi_rel_err(x,y,t)=1.9237e-05
+memory: 2153 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 743.363 s, walltime+callback: 778.963 s, walltime/epoch: 599.576 ms
+throughput: 1.749 Mcells/s
+
+epoch=01300
+residual: eqn:0.0069608, imp:0.0056226
+epoch=1300, predicted_chi=2.0977, phi_rel_err(x,y,t)=1.9400e-05
+memory: 2153 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 773.095 s, walltime+callback: 809.605 s, walltime/epoch: 594.652 ms
+throughput: 1.763 Mcells/s
+
+epoch=01350
+residual: eqn:0.0068267, imp:0.0055888
+epoch=1350, predicted_chi=2.1027, phi_rel_err(x,y,t)=1.9182e-05
+memory: 2153 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 803.267 s, walltime+callback: 840.691 s, walltime/epoch: 603.434 ms
+throughput: 1.738 Mcells/s
+
+epoch=01400
+residual: eqn:0.0067037, imp:0.0055602
+epoch=1400, predicted_chi=2.107, phi_rel_err(x,y,t)=1.8936e-05
+memory: 2153 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 832.870 s, walltime+callback: 871.237 s, walltime/epoch: 592.059 ms
+throughput: 1.771 Mcells/s
+
+epoch=01450
+residual: eqn:0.0065657, imp:0.0055494
+epoch=1450, predicted_chi=2.1119, phi_rel_err(x,y,t)=1.8588e-05
+memory: 2138 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 863.065 s, walltime+callback: 902.362 s, walltime/epoch: 603.889 ms
+throughput: 1.736 Mcells/s
+
+epoch=01500
+residual: eqn:0.006442, imp:0.0055521
+epoch=1500, predicted_chi=2.116, phi_rel_err(x,y,t)=1.8134e-05
+memory: 2153 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 894.036 s, walltime+callback: 934.289 s, walltime/epoch: 619.429 ms
+throughput: 1.693 Mcells/s
+chi_00005.png
+phi_00005.png
+
+epoch=01550
+residual: eqn:0.0063549, imp:0.0055522
+epoch=1550, predicted_chi=2.1183, phi_rel_err(x,y,t)=1.7590e-05
+memory: 2243 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 924.011 s, walltime+callback: 967.718 s, walltime/epoch: 599.497 ms
+throughput: 1.749 Mcells/s
+
+epoch=01600
+residual: eqn:0.0062914, imp:0.0055501
+epoch=1600, predicted_chi=2.12, phi_rel_err(x,y,t)=1.7017e-05
+memory: 2243 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 955.114 s, walltime+callback: 999.814 s, walltime/epoch: 622.052 ms
+throughput: 1.686 Mcells/s
+
+epoch=01650
+residual: eqn:0.0062527, imp:0.0055446
+epoch=1650, predicted_chi=2.121, phi_rel_err(x,y,t)=1.6517e-05
+memory: 2243 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 984.817 s, walltime+callback: 1030.406 s, walltime/epoch: 594.066 ms
+throughput: 1.765 Mcells/s
+
+epoch=01700
+residual: eqn:0.0062286, imp:0.0055366
+epoch=1700, predicted_chi=2.1214, phi_rel_err(x,y,t)=1.6101e-05
+memory: 2243 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1013.040 s, walltime+callback: 1059.461 s, walltime/epoch: 564.463 ms
+throughput: 1.858 Mcells/s
+
+epoch=01750
+residual: eqn:0.0062125, imp:0.0055288
+epoch=1750, predicted_chi=2.1217, phi_rel_err(x,y,t)=1.5789e-05
+memory: 2243 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1041.991 s, walltime+callback: 1089.264 s, walltime/epoch: 579.028 ms
+throughput: 1.811 Mcells/s
+
+epoch=01800
+residual: eqn:0.0061974, imp:0.005524
+epoch=1800, predicted_chi=2.122, phi_rel_err(x,y,t)=1.5493e-05
+memory: 2243 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1070.753 s, walltime+callback: 1118.890 s, walltime/epoch: 575.233 ms
+throughput: 1.823 Mcells/s
+chi_00006.png
+phi_00006.png
+
+epoch=01850
+residual: eqn:0.0061846, imp:0.0055223
+epoch=1850, predicted_chi=2.1224, phi_rel_err(x,y,t)=1.5330e-05
+memory: 2145 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1099.782 s, walltime+callback: 1151.517 s, walltime/epoch: 580.571 ms
+throughput: 1.806 Mcells/s
+
+epoch=01900
+residual: eqn:0.0061747, imp:0.005521
+epoch=1900, predicted_chi=2.1227, phi_rel_err(x,y,t)=1.5215e-05
+memory: 2131 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1127.565 s, walltime+callback: 1180.132 s, walltime/epoch: 555.660 ms
+throughput: 1.887 Mcells/s
+
+epoch=01950
+residual: eqn:0.006167, imp:0.0055199
+epoch=1950, predicted_chi=2.1229, phi_rel_err(x,y,t)=1.5103e-05
+memory: 2145 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1155.709 s, walltime+callback: 1209.107 s, walltime/epoch: 562.883 ms
+throughput: 1.863 Mcells/s
+
+epoch=02000
+residual: eqn:0.006161, imp:0.0055192
+epoch=2000, predicted_chi=2.1231, phi_rel_err(x,y,t)=1.5003e-05
+memory: 2145 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1183.051 s, walltime+callback: 1237.292 s, walltime/epoch: 546.844 ms
+throughput: 1.918 Mcells/s
+
+epoch=02050
+residual: eqn:0.0061548, imp:0.0055189
+epoch=2050, predicted_chi=2.1233, phi_rel_err(x,y,t)=1.4913e-05
+memory: 2145 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1212.031 s, walltime+callback: 1267.094 s, walltime/epoch: 579.595 ms
+throughput: 1.809 Mcells/s
+
+epoch=02100
+residual: eqn:0.0061519, imp:0.0055166
+epoch=2100, predicted_chi=2.1235, phi_rel_err(x,y,t)=1.4835e-05
+memory: 2145 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1239.863 s, walltime+callback: 1295.757 s, walltime/epoch: 556.638 ms
+throughput: 1.884 Mcells/s
+chi_00007.png
+phi_00007.png
+
+epoch=02150
+residual: eqn:0.0061506, imp:0.005513
+epoch=2150, predicted_chi=2.1236, phi_rel_err(x,y,t)=1.4759e-05
+memory: 2117 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1269.008 s, walltime+callback: 1328.058 s, walltime/epoch: 582.915 ms
+throughput: 1.799 Mcells/s
+
+epoch=02200
+residual: eqn:0.0061508, imp:0.0055089
+epoch=2200, predicted_chi=2.1237, phi_rel_err(x,y,t)=1.4682e-05
+memory: 2118 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1297.218 s, walltime+callback: 1357.109 s, walltime/epoch: 564.189 ms
+throughput: 1.859 Mcells/s
+
+epoch=02250
+residual: eqn:0.0061504, imp:0.0055057
+epoch=2250, predicted_chi=2.1239, phi_rel_err(x,y,t)=1.4595e-05
+memory: 2118 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1325.706 s, walltime+callback: 1386.455 s, walltime/epoch: 569.757 ms
+throughput: 1.840 Mcells/s
+
+epoch=02300
+residual: eqn:0.0061495, imp:0.0055036
+epoch=2300, predicted_chi=2.124, phi_rel_err(x,y,t)=1.4508e-05
+memory: 2118 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1353.412 s, walltime+callback: 1415.001 s, walltime/epoch: 554.129 ms
+throughput: 1.892 Mcells/s
+
+epoch=02350
+residual: eqn:0.0061488, imp:0.005502
+epoch=2350, predicted_chi=2.1241, phi_rel_err(x,y,t)=1.4439e-05
+memory: 2106 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1381.594 s, walltime+callback: 1444.050 s, walltime/epoch: 563.631 ms
+throughput: 1.860 Mcells/s
+
+epoch=02400
+residual: eqn:0.0061489, imp:0.0055001
+epoch=2400, predicted_chi=2.1241, phi_rel_err(x,y,t)=1.4377e-05
+memory: 2118 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1409.361 s, walltime+callback: 1472.650 s, walltime/epoch: 555.344 ms
+throughput: 1.888 Mcells/s
+chi_00008.png
+phi_00008.png
+
+epoch=02450
+residual: eqn:0.0061489, imp:0.0054985
+epoch=2450, predicted_chi=2.1243, phi_rel_err(x,y,t)=1.4323e-05
+memory: 2051 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1438.806 s, walltime+callback: 1505.516 s, walltime/epoch: 588.900 ms
+throughput: 1.781 Mcells/s
+
+epoch=02500
+residual: eqn:0.0061488, imp:0.0054972
+epoch=2500, predicted_chi=2.1243, phi_rel_err(x,y,t)=1.4274e-05
+memory: 2064 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1466.976 s, walltime+callback: 1534.521 s, walltime/epoch: 563.412 ms
+throughput: 1.861 Mcells/s
+final_phi_rel_err_t.png
+--> Loading ground truth arguments from C:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Cahn_Hilliard\Data\chi_2_3_64\args.json

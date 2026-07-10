@@ -1,0 +1,56 @@
+c:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Tests\poisson_updated.py
+multigrid levels: [(32, 32), (16, 16), (8, 8), (4, 4), (2, 2)]
+Running L-BFGS_TF optimizer
+
+epoch=00000
+residual: 0:17.484
+error: u:1
+memory: 418 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 4.046 s, walltime+callback: 4.047 s, walltime/epoch: 0.000 ms
+throughput: 0.000 Mcells/s
+data_00000.pickle
+rel_error_all.png
+rel_error_all_2.png
+
+epoch=00100
+residual: 0:0.50332
+error: u:0.0031479
+memory: 463 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 17.816 s, walltime+callback: 21.264 s, walltime/epoch: 137.707 ms
+throughput: 0.007 Mcells/s
+data_00001.pickle
+rel_error_all.png
+rel_error_all_2.png
+
+epoch=00200
+residual: 0:0.00026025
+error: u:1.7039e-06
+memory: 495 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 37.410 s, walltime+callback: 43.517 s, walltime/epoch: 195.936 ms
+throughput: 0.005 Mcells/s
+data_00002.pickle
+rel_error_all.png
+rel_error_all_2.png
+
+epoch=00300
+residual: 0:4.6751e-07
+error: u:2.304e-08
+memory: 525 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 61.558 s, walltime+callback: 76.983 s, walltime/epoch: 241.481 ms
+throughput: 0.004 Mcells/s
+data_00003.pickle
+rel_error_all.png
+rel_error_all_2.png
+
+epoch=00400
+residual: 0:1.147e-08
+error: u:7.1923e-11
+memory: 585 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 86.261 s, walltime+callback: 112.220 s, walltime/epoch: 247.028 ms
+throughput: 0.004 Mcells/s
+data_00004.pickle
+rel_error_all.png
+rel_error_all_2.png
+data.pickle
+rel_error_all.png
+rel_error_all_2.png

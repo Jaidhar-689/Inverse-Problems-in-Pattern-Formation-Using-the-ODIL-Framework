@@ -1,0 +1,45 @@
+c:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\odil-main\examples\velocity_from_tracer\veltracer.py
+multigrid levels: [(64, 64, 64), (32, 32, 32), (16, 16, 16), (8, 8, 8), (4, 4, 4), (2, 2, 2)]
+Running AdamNative optimizer
+
+epoch=00000
+residual: 0:3.364, 1:23.727, 2:0, 3:0, 4:0, 5:0
+memory: 469 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2.132 s, walltime+callback: 2.133 s, walltime/epoch: 0.000 ms
+throughput: 0.000 Mcells/s
+u_00000.png
+
+epoch=00100
+residual: 0:0.1746, 1:0.098433, 2:0.10301, 3:0.10027, 4:0.060013, 5:0.028654
+memory: 558 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 7.307 s, walltime+callback: 7.938 s, walltime/epoch: 51.746 ms
+throughput: 5.066 Mcells/s
+u_00001.png
+
+epoch=00200
+residual: 0:0.13999, 1:0.0059997, 2:0.11186, 3:0.11946, 4:0.068012, 5:0.038013
+memory: 574 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 13.324 s, walltime+callback: 15.173 s, walltime/epoch: 60.177 ms
+throughput: 4.356 Mcells/s
+u_00002.png
+
+epoch=00300
+residual: 0:0.13726, 1:0.0060293, 2:0.11145, 3:0.12063, 4:0.070241, 5:0.037548
+memory: 586 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 19.557 s, walltime+callback: 22.400 s, walltime/epoch: 62.332 ms
+throughput: 4.206 Mcells/s
+u_00003.png
+
+epoch=00400
+residual: 0:0.13632, 1:0.0060905, 2:0.11724, 3:0.12143, 4:0.07114, 5:0.03905
+memory: 606 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 25.799 s, walltime+callback: 29.697 s, walltime/epoch: 62.412 ms
+throughput: 4.200 Mcells/s
+u_00004.png
+
+epoch=00500
+residual: 0:0.13355, 1:0.0061196, 2:0.10836, 3:0.11824, 4:0.069881, 5:0.037676
+memory: 620 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 31.344 s, walltime+callback: 36.030 s, walltime/epoch: 55.456 ms
+throughput: 4.727 Mcells/s
+u_00005.png

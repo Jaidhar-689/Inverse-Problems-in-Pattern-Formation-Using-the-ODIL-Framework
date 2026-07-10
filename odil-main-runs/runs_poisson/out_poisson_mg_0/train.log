@@ -1,0 +1,91 @@
+c:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\odil-main\examples\poisson\poisson.py
+Running AdamNative optimizer
+
+epoch=00000
+residual: 0:142.68
+error: u:0.46782
+memory: 401 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2.198 s, walltime+callback: 2.199 s, walltime/epoch: 0.000 ms
+throughput: 0.000 Mcells/s
+data_00000.pickle
+
+epoch=00100
+residual: 0:62.91
+error: u:0.30332
+memory: 452 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2.763 s, walltime+callback: 2.849 s, walltime/epoch: 5.652 ms
+throughput: 0.181 Mcells/s
+data_00001.pickle
+
+epoch=00200
+residual: 0:25.233
+error: u:0.21505
+memory: 452 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2.948 s, walltime+callback: 3.079 s, walltime/epoch: 1.848 ms
+throughput: 0.554 Mcells/s
+data_00002.pickle
+
+epoch=00300
+residual: 0:11.295
+error: u:0.16988
+memory: 446 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 3.117 s, walltime+callback: 3.292 s, walltime/epoch: 1.694 ms
+throughput: 0.605 Mcells/s
+data_00003.pickle
+
+epoch=00400
+residual: 0:7.0868
+error: u:0.14491
+memory: 446 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 3.269 s, walltime+callback: 3.484 s, walltime/epoch: 1.522 ms
+throughput: 0.673 Mcells/s
+data_00004.pickle
+
+epoch=00500
+residual: 0:5.5094
+error: u:0.12904
+memory: 446 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 3.416 s, walltime+callback: 3.668 s, walltime/epoch: 1.468 ms
+throughput: 0.698 Mcells/s
+data_00005.pickle
+
+epoch=00600
+residual: 0:4.5888
+error: u:0.11746
+memory: 447 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 3.602 s, walltime+callback: 3.899 s, walltime/epoch: 1.862 ms
+throughput: 0.550 Mcells/s
+data_00006.pickle
+
+epoch=00700
+residual: 0:4.0575
+error: u:0.10849
+memory: 446 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 3.893 s, walltime+callback: 4.256 s, walltime/epoch: 2.903 ms
+throughput: 0.353 Mcells/s
+data_00007.pickle
+
+epoch=00800
+residual: 0:3.6644
+error: u:0.10109
+memory: 447 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 4.081 s, walltime+callback: 4.490 s, walltime/epoch: 1.889 ms
+throughput: 0.542 Mcells/s
+data_00008.pickle
+
+epoch=00900
+residual: 0:3.1007
+error: u:0.094862
+memory: 447 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 4.237 s, walltime+callback: 4.683 s, walltime/epoch: 1.555 ms
+throughput: 0.658 Mcells/s
+data_00009.pickle
+
+epoch=01000
+residual: 0:2.9781
+error: u:0.089551
+memory: 448 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 4.390 s, walltime+callback: 4.876 s, walltime/epoch: 1.531 ms
+throughput: 0.669 Mcells/s
+data_00010.pickle
+data.pickle

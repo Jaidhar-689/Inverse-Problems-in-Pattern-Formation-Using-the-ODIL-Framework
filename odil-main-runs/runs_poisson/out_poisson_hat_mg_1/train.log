@@ -1,0 +1,44 @@
+c:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\odil-main\examples\poisson\poisson.py
+multigrid levels: [(32, 32), (16, 16), (8, 8), (4, 4), (2, 2)]
+Running AdamNative optimizer
+
+epoch=00000
+residual: 0:19.277
+error: u:0.66705
+memory: 425 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 4.510 s, walltime+callback: 4.512 s, walltime/epoch: 0.000 ms
+throughput: 0.000 Mcells/s
+data_00000.pickle
+
+epoch=00100
+residual: 0:11.695
+error: u:0.57772
+memory: 468 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 5.305 s, walltime+callback: 8.562 s, walltime/epoch: 7.947 ms
+throughput: 0.129 Mcells/s
+data_00001.pickle
+
+epoch=00200
+residual: 0:7.1674
+error: u:0.35299
+memory: 469 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 5.680 s, walltime+callback: 9.497 s, walltime/epoch: 3.751 ms
+throughput: 0.273 Mcells/s
+data_00002.pickle
+
+epoch=00300
+residual: 0:4.0106
+error: u:0.18532
+memory: 469 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 6.072 s, walltime+callback: 10.582 s, walltime/epoch: 3.921 ms
+throughput: 0.261 Mcells/s
+data_00003.pickle
+
+epoch=00400
+residual: 0:1.769
+error: u:0.085001
+memory: 469 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 6.406 s, walltime+callback: 11.455 s, walltime/epoch: 3.337 ms
+throughput: 0.307 Mcells/s
+data_00004.pickle
+data.pickle

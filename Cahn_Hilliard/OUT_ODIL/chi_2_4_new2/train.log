@@ -1,0 +1,110 @@
+c:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Cahn_Hilliard\ODIL\2CH_Main_odil.py
+--> Attempting to load data from: C:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Cahn_Hilliard\Data\chi_2_4_64\data.pkl
+Mapping FiPy sparse data to ODIL uniform constant dt grid...
+--> Imposing data across 64 random time slices (Total spatial points: 1048576).
+odil time: [  0.   7.  14.  21.  28.  35.  42.  49.  56.  63.  70.  77.  84.  91.
+  98. 105. 112. 119. 126. 133. 140. 147. 154. 161. 168. 175. 182. 189.
+ 196. 203. 210. 217. 224. 231. 238. 245. 252. 259. 266. 273. 280. 287.
+ 294. 301. 308. 315. 322. 329. 336. 343. 350. 357. 364. 371. 378. 385.
+ 392. 399. 406. 413. 420. 427. 434. 441.]
+Fipy time: [  0.   7.  14.  21.  28.  35.  42.  49.  56.  63.  70.  77.  84.  91.
+  98. 105. 112. 119. 126. 133. 140. 147. 154. 161. 168. 175. 182. 189.
+ 196. 203. 210. 217. 224. 231. 238. 245. 252. 259. 266. 273. 280. 287.
+ 294. 301. 308. 315. 322. 329. 336. 343. 350. 357. 364. 371. 378. 385.
+ 392. 399. 406. 413. 420. 427. 434. 441.]
+difference time: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+Starting optimization to infer constant 'chi'...
+Running L-BFGS-B optimizer
+
+epoch=00000
+residual: eqn_phi:0.0033497, eqn_mu:0.91163, imp:0
+epoch=0, predicted_chi=2, phi_rel_err(x,y,t)=0.0000e+00
+memory: 839 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 5.051 s, walltime+callback: 5.052 s, walltime/epoch: 0.000 ms
+throughput: 0.000 Mcells/s
+chi_00000.png
+phi_00000.png
+
+epoch=00050
+residual: eqn_phi:0.14825, eqn_mu:0.62793, imp:0.33198
+epoch=50, predicted_chi=2.4731, phi_rel_err(x,y,t)=3.4999e-03
+memory: 3097 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 46.461 s, walltime+callback: 50.236 s, walltime/epoch: 828.184 ms
+throughput: 1.266 Mcells/s
+
+epoch=00100
+residual: eqn_phi:0.012667, eqn_mu:0.54518, imp:0.40569
+epoch=100, predicted_chi=2.383, phi_rel_err(x,y,t)=1.1538e-03
+memory: 3113 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 100.541 s, walltime+callback: 105.788 s, walltime/epoch: 1081.605 ms
+throughput: 0.969 Mcells/s
+chi_00001.png
+phi_00001.png
+
+epoch=00150
+residual: eqn_phi:0.021388, eqn_mu:0.52908, imp:0.41785
+epoch=150, predicted_chi=2.3945, phi_rel_err(x,y,t)=1.2736e-03
+memory: 3249 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 155.287 s, walltime+callback: 164.576 s, walltime/epoch: 1094.914 ms
+throughput: 0.958 Mcells/s
+
+epoch=00200
+residual: eqn_phi:0.0096722, eqn_mu:0.5259, imp:0.41943
+epoch=200, predicted_chi=2.3795, phi_rel_err(x,y,t)=1.1442e-03
+memory: 3249 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 208.228 s, walltime+callback: 218.984 s, walltime/epoch: 1058.821 ms
+throughput: 0.990 Mcells/s
+chi_00002.png
+phi_00002.png
+
+epoch=00250
+residual: eqn_phi:0.0052708, eqn_mu:0.5234, imp:0.42162
+epoch=250, predicted_chi=2.3857, phi_rel_err(x,y,t)=1.0504e-03
+memory: 3348 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 262.532 s, walltime+callback: 277.004 s, walltime/epoch: 1086.097 ms
+throughput: 0.965 Mcells/s
+
+epoch=00300
+residual: eqn_phi:0.0039366, eqn_mu:0.5227, imp:0.42223
+epoch=300, predicted_chi=2.388, phi_rel_err(x,y,t)=1.0027e-03
+memory: 3348 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 315.231 s, walltime+callback: 331.188 s, walltime/epoch: 1053.975 ms
+throughput: 0.995 Mcells/s
+chi_00003.png
+phi_00003.png
+
+epoch=00350
+residual: eqn_phi:0.0036455, eqn_mu:0.52215, imp:0.4228
+epoch=350, predicted_chi=2.3861, phi_rel_err(x,y,t)=9.8664e-04
+memory: 3196 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 367.890 s, walltime+callback: 387.886 s, walltime/epoch: 1053.180 ms
+throughput: 0.996 Mcells/s
+
+epoch=00400
+residual: eqn_phi:0.0032871, eqn_mu:0.52145, imp:0.42359
+epoch=400, predicted_chi=2.389, phi_rel_err(x,y,t)=9.7998e-04
+memory: 3196 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 420.312 s, walltime+callback: 441.764 s, walltime/epoch: 1048.429 ms
+throughput: 1.000 Mcells/s
+chi_00004.png
+phi_00004.png
+
+epoch=00450
+residual: eqn_phi:0.0031465, eqn_mu:0.52099, imp:0.42411
+epoch=450, predicted_chi=2.3887, phi_rel_err(x,y,t)=9.7961e-04
+memory: 3422 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 473.803 s, walltime+callback: 498.983 s, walltime/epoch: 1069.817 ms
+throughput: 0.980 Mcells/s
+
+epoch=00500
+residual: eqn_phi:0.0032264, eqn_mu:0.52081, imp:0.42429
+epoch=500, predicted_chi=2.3881, phi_rel_err(x,y,t)=9.7691e-04
+memory: 3422 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 527.380 s, walltime+callback: 554.089 s, walltime/epoch: 1071.547 ms
+throughput: 0.979 Mcells/s
+chi_00005.png
+phi_00005.png
+final_phi_rel_err_t.png
+--> Loading ground truth arguments from C:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Cahn_Hilliard\Data\chi_2_5_64\args.json

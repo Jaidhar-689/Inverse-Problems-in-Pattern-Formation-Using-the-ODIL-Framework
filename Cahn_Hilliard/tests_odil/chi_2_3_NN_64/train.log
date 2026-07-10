@@ -1,0 +1,149 @@
+c:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Cahn_Hilliard\ODIL\Odil_test_nn_main.py
+--> Attempting to load data from: C:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Cahn_Hilliard\Data\chi_2_3_64\data.pkl
+Mapping FiPy sparse data to ODIL uniform constant dt grid...
+--> Imposing data across 64 random time slices (Total spatial points: 1048576).
+odil time: [  0.   2.   4.   6.   8.  10.  12.  14.  16.  18.  20.  22.  24.  26.
+  28.  30.  32.  34.  36.  38.  40.  42.  44.  46.  48.  50.  52.  54.
+  56.  58.  60.  62.  64.  66.  68.  70.  72.  74.  76.  78.  80.  82.
+  84.  86.  88.  90.  92.  94.  96.  98. 100. 102. 104. 106. 108. 110.
+ 112. 114. 116. 118. 120. 122. 124. 126.]
+Fipy time: [  0.   2.   4.   6.   8.  10.  12.  14.  16.  18.  20.  22.  24.  26.
+  28.  30.  32.  34.  36.  38.  40.  42.  44.  46.  48.  50.  52.  54.
+  56.  58.  60.  62.  64.  66.  68.  70.  72.  74.  76.  78.  80.  82.
+  84.  86.  88.  90.  92.  94.  96.  98. 100. 102. 104. 106. 108. 110.
+ 112. 114. 116. 118. 120. 122. 124. 126.]
+difference time: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+Starting optimization to infer constant 'chi'...
+Running L-BFGS-B optimizer
+
+epoch=00000
+residual: eqn:4.2301, imp:0
+epoch=0, phi_rel_err=0.0000e+00, df_dphi_rel_err=1.1008e+00
+memory: 2531 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 7.031 s, walltime+callback: 7.032 s, walltime/epoch: 0.000 ms
+throughput: 0.000 Mcells/s
+non_ideal_term_00000.png
+phi_00000.png
+
+epoch=00050
+residual: eqn:0.51303, imp:0.30163
+epoch=50, phi_rel_err=1.9510e-04, df_dphi_rel_err=5.6639e-01
+memory: 3883 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 173.223 s, walltime+callback: 177.035 s, walltime/epoch: 3323.843 ms
+throughput: 0.315 Mcells/s
+
+epoch=00100
+residual: eqn:0.28863, imp:0.28175
+epoch=100, phi_rel_err=1.1859e-04, df_dphi_rel_err=4.8760e-01
+memory: 3849 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 331.361 s, walltime+callback: 336.036 s, walltime/epoch: 3162.770 ms
+throughput: 0.332 Mcells/s
+non_ideal_term_00001.png
+phi_00001.png
+
+epoch=00150
+residual: eqn:0.19417, imp:0.2548
+epoch=150, phi_rel_err=1.0274e-04, df_dphi_rel_err=4.1546e-01
+memory: 3885 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 497.581 s, walltime+callback: 506.237 s, walltime/epoch: 3324.385 ms
+throughput: 0.315 Mcells/s
+
+epoch=00200
+residual: eqn:0.15567, imp:0.21547
+epoch=200, phi_rel_err=8.8809e-05, df_dphi_rel_err=3.4348e-01
+memory: 3885 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 658.411 s, walltime+callback: 667.934 s, walltime/epoch: 3216.606 ms
+throughput: 0.326 Mcells/s
+non_ideal_term_00002.png
+phi_00002.png
+
+epoch=00250
+residual: eqn:0.13531, imp:0.1724
+epoch=250, phi_rel_err=7.0872e-05, df_dphi_rel_err=2.7029e-01
+memory: 4140 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 825.422 s, walltime+callback: 838.545 s, walltime/epoch: 3340.219 ms
+throughput: 0.314 Mcells/s
+
+epoch=00300
+residual: eqn:0.12145, imp:0.13927
+epoch=300, phi_rel_err=5.4634e-05, df_dphi_rel_err=2.3199e-01
+memory: 4139 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 987.020 s, walltime+callback: 1001.042 s, walltime/epoch: 3231.971 ms
+throughput: 0.324 Mcells/s
+non_ideal_term_00003.png
+phi_00003.png
+
+epoch=00350
+residual: eqn:0.11225, imp:0.11883
+epoch=350, phi_rel_err=4.6003e-05, df_dphi_rel_err=2.1566e-01
+memory: 3917 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1154.484 s, walltime+callback: 1172.338 s, walltime/epoch: 3349.268 ms
+throughput: 0.313 Mcells/s
+
+epoch=00400
+residual: eqn:0.10548, imp:0.10753
+epoch=400, phi_rel_err=4.1235e-05, df_dphi_rel_err=2.0323e-01
+memory: 3917 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1315.383 s, walltime+callback: 1334.121 s, walltime/epoch: 3217.988 ms
+throughput: 0.326 Mcells/s
+non_ideal_term_00004.png
+phi_00004.png
+
+epoch=00450
+residual: eqn:0.0998, imp:0.10069
+epoch=450, phi_rel_err=3.3175e-05, df_dphi_rel_err=1.9216e-01
+memory: 4148 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1477.864 s, walltime+callback: 1500.233 s, walltime/epoch: 3249.612 ms
+throughput: 0.323 Mcells/s
+
+epoch=00500
+residual: eqn:0.094746, imp:0.095539
+epoch=500, phi_rel_err=3.2407e-05, df_dphi_rel_err=1.8409e-01
+memory: 4148 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1643.029 s, walltime+callback: 1666.253 s, walltime/epoch: 3303.304 ms
+throughput: 0.317 Mcells/s
+non_ideal_term_00005.png
+phi_00005.png
+
+epoch=00550
+residual: eqn:0.089298, imp:0.091123
+epoch=550, phi_rel_err=3.3670e-05, df_dphi_rel_err=1.7741e-01
+memory: 3883 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1808.692 s, walltime+callback: 1835.888 s, walltime/epoch: 3313.257 ms
+throughput: 0.316 Mcells/s
+
+epoch=00600
+residual: eqn:0.083249, imp:0.086686
+epoch=600, phi_rel_err=3.1609e-05, df_dphi_rel_err=1.7441e-01
+memory: 3883 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1970.503 s, walltime+callback: 1998.578 s, walltime/epoch: 3236.222 ms
+throughput: 0.324 Mcells/s
+non_ideal_term_00006.png
+phi_00006.png
+
+epoch=00650
+residual: eqn:0.077221, imp:0.082672
+epoch=650, phi_rel_err=3.1943e-05, df_dphi_rel_err=1.7576e-01
+memory: 3883 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2135.673 s, walltime+callback: 2167.569 s, walltime/epoch: 3303.406 ms
+throughput: 0.317 Mcells/s
+
+epoch=00700
+residual: eqn:0.072823, imp:0.077888
+epoch=700, phi_rel_err=2.9995e-05, df_dphi_rel_err=1.8349e-01
+memory: 3883 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2300.053 s, walltime+callback: 2332.815 s, walltime/epoch: 3287.600 ms
+throughput: 0.319 Mcells/s
+non_ideal_term_00007.png
+phi_00007.png
+
+epoch=00750
+residual: eqn:0.069277, imp:0.073362
+epoch=750, phi_rel_err=2.6666e-05, df_dphi_rel_err=1.9051e-01
+memory: 4006 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2459.267 s, walltime+callback: 2495.605 s, walltime/epoch: 3184.282 ms
+throughput: 0.329 Mcells/s
+final_phi_rel_err_t.png
+--> Exported portable NN model to final_chi_net.pkl

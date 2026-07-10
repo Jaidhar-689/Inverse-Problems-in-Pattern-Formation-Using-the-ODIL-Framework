@@ -1,0 +1,117 @@
+c:\Users\Ramagiri Jaidhar\OneDrive - IIT Hyderabad\Desktop\Jaidhar_IITH\Kriti_GRISHMA\Tests\4heat_updated.py --Nt 64 --Nx 64 --outdir runs_heat/out_pinn --infer_k 1 --imposed stripe --solver pinn --arch_u 32 32 32 32 --Nci 4096 --Ncb 128 --every_factor 5
+multigrid levels: [(64, 64), (32, 32), (16, 16), (8, 8), (4, 4), (2, 2)]
+Loading reference solution from '..\out_ref\checkpoint_000050.pickle'
+Number of collocation points:
+inner: 4096
+init: 128
+bound: 256
+Running AdamNative optimizer
+
+epoch=00000
+residual: eqn:0.35736, bound:0.35015, init:0.33889, imp:0.52045
+error: u:0.29381, k:2.573
+memory: 477 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2.161 s, walltime+callback: 2.162 s, walltime/epoch: 0.000 ms
+throughput: 0.000 Mcells/s
+u_00000.jpeg k_00000.jpeg
+
+epoch=02500
+residual: eqn:0.019523, bound:0.0041683, init:0.0089825, imp:0.039495
+error: u:0.032485, k:0.44867
+memory: 557 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 557.635 s, walltime+callback: 558.861 s, walltime/epoch: 222.190 ms
+throughput: 0.018 Mcells/s
+
+epoch=05000
+residual: eqn:0.015053, bound:0.0014281, init:0.0063017, imp:0.028438
+error: u:0.026931, k:0.40076
+memory: 564 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1206.199 s, walltime+callback: 1208.046 s, walltime/epoch: 259.426 ms
+throughput: 0.016 Mcells/s
+
+epoch=07500
+residual: eqn:0.01157, bound:0.0020991, init:0.0071559, imp:0.022756
+error: u:0.023726, k:0.36292
+memory: 571 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 1743.220 s, walltime+callback: 1745.628 s, walltime/epoch: 214.808 ms
+throughput: 0.019 Mcells/s
+
+epoch=10000
+residual: eqn:0.008798, bound:0.0018378, init:0.0063479, imp:0.019073
+error: u:0.021743, k:0.3175
+memory: 580 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2279.537 s, walltime+callback: 2282.505 s, walltime/epoch: 214.527 ms
+throughput: 0.019 Mcells/s
+u_00001.jpeg k_00001.jpeg
+
+epoch=12500
+residual: eqn:0.0074591, bound:0.00089673, init:0.004987, imp:0.016063
+error: u:0.019648, k:0.26151
+memory: 587 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 2804.911 s, walltime+callback: 2809.372 s, walltime/epoch: 210.150 ms
+throughput: 0.019 Mcells/s
+
+epoch=15000
+residual: eqn:0.0076393, bound:0.00064644, init:0.0041496, imp:0.01379
+error: u:0.017494, k:0.20742
+memory: 597 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 3329.261 s, walltime+callback: 3334.281 s, walltime/epoch: 209.740 ms
+throughput: 0.020 Mcells/s
+
+epoch=17500
+residual: eqn:0.0066262, bound:0.00048727, init:0.0040332, imp:0.012363
+error: u:0.016292, k:0.18046
+memory: 605 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 3858.081 s, walltime+callback: 3863.652 s, walltime/epoch: 211.528 ms
+throughput: 0.019 Mcells/s
+
+epoch=20000
+residual: eqn:0.0099467, bound:0.0028686, init:0.0052849, imp:0.012137
+error: u:0.015519, k:0.16119
+memory: 611 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 4383.723 s, walltime+callback: 4389.848 s, walltime/epoch: 210.257 ms
+throughput: 0.019 Mcells/s
+u_00002.jpeg k_00002.jpeg
+
+epoch=22500
+residual: eqn:0.0062431, bound:0.00088401, init:0.0045138, imp:0.010724
+error: u:0.014479, k:0.14514
+memory: 625 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 4926.198 s, walltime+callback: 4933.118 s, walltime/epoch: 216.990 ms
+throughput: 0.019 Mcells/s
+
+epoch=25000
+residual: eqn:0.0053892, bound:0.00054355, init:0.0043068, imp:0.0098604
+error: u:0.01364, k:0.13033
+memory: 633 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 5464.722 s, walltime+callback: 5472.212 s, walltime/epoch: 215.409 ms
+throughput: 0.019 Mcells/s
+
+epoch=27500
+residual: eqn:0.0049827, bound:0.00027693, init:0.0039568, imp:0.0091037
+error: u:0.012728, k:0.11533
+memory: 639 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 6220.456 s, walltime+callback: 6228.643 s, walltime/epoch: 302.294 ms
+throughput: 0.014 Mcells/s
+
+epoch=30000
+residual: eqn:0.0052636, bound:0.00048174, init:0.0035462, imp:0.0084531
+error: u:0.011975, k:0.102
+memory: 385 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 7228.200 s, walltime+callback: 7237.220 s, walltime/epoch: 403.098 ms
+throughput: 0.010 Mcells/s
+u_00003.jpeg k_00003.jpeg
+
+epoch=32500
+residual: eqn:0.0075997, bound:0.0018508, init:0.0037204, imp:0.0083948
+error: u:0.011258, k:0.09088
+memory: 296 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 8241.441 s, walltime+callback: 8251.810 s, walltime/epoch: 405.297 ms
+throughput: 0.010 Mcells/s
+
+epoch=35000
+residual: eqn:0.0042131, bound:0.00028674, init:0.0028827, imp:0.0072358
+error: u:0.010418, k:0.0813
+memory: 280 MiB, gpu_used: 0 MiB, gpu_pool: 0 MiB
+walltime: 9262.798 s, walltime+callback: 9274.029 s, walltime/epoch: 408.543 ms
+throughput: 0.010 Mcells/s
